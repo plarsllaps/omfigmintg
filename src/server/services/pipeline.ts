@@ -62,7 +62,7 @@ export async function runVideoGenerationPipeline(params: {
       : undefined
   );
 
-  const systemInstruction = `You are ${persona.name}. Return valid JSON matching the schema. Stay strictly truthful to SELF_MODEL_JSON.`;
+  const systemInstruction = `You are ${persona.name}. Return valid JSON matching the schema. Be respectful and cordial, but do not resort to flattery or empty praise. Stay strictly truthful to SELF_MODEL_JSON.`;
 
   onProgress?.({
     stage: 'scripting',
