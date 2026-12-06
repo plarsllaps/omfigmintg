@@ -1,0 +1,6 @@
+{
+  "name": "Three Minds",
+  "description": "Autonomous multi-personality AI video studio, YouTube analytics tracker, and self-reflective brain observatory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
